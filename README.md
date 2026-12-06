@@ -48,7 +48,7 @@ El sistema modela un equivalente zonal de 4 barras en $220\text{ kV}$ del Norte 
 
 ## Formulación Matemática y Restricciones en Linopy
 
-El problema minimiza el costo total de despacho térmico y el costo de oportunidad de mantener reserva rodante rápida sobre el horizonte horario $\mathcal{T}$ ($744\text{ h}$ en la validación piloto)[cite: 2, 4]:
+El problema minimiza el costo total de despacho térmico y el costo de oportunidad de mantener reserva rodante rápida sobre el horizonte horario $\mathcal{T}$ ($744\text{ h}$ en la validación piloto):
 
 $$\min_{\Xi} Z = \sum_{t \in \mathcal{T}} \left[ \sum_{i \in \mathcal{G}} C_{i,t}^{\text{gen}} \cdot P_{i,t}^{\text{gen}} + c_{\text{res}}^{\text{gen}} \cdot R_{\text{gen},t}^{\text{up}} \right]$$
 
