@@ -1,0 +1,27 @@
+# Entornos virtuales y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Archivos temporales de Excel y datos locales pesados
+~$*.xlsx
+*.tmp
+
+# Salidas generadas automáticamente (mantener estructura de carpetas)
+results/figuras/*.png
+!results/figuras/.gitkeep
+
+# Archivos de sistema operativo e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
