@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Framework](https://img.shields.io/badge/PyPSA-Linopy%20%7C%20HiGHS-green)
 
-Repositorio de simulación tecno-económica desarrollado en el marco del **Proyecto de Título**. El modelo evalúa el despacho conjunto de energía y reserva secundaria de frecuencia (**CSF+**) mediante flujo de carga óptimo en corriente continua (**DC-OPF**) para una planta de electrólisis PEM de $10\text{ MW}$ conectada al Sistema Eléctrico Nacional (SEN) de Chile[cite: 1, 2].
+Repositorio de simulación tecno-económica desarrollado en el marco del **Proyecto de Título**. El modelo evalúa el despacho conjunto de energía y reserva secundaria de frecuencia (**CSF+**) mediante flujo de carga óptimo en corriente continua (**DC-OPF**) para una planta de electrólisis PEM de $10\text{ MW}$ conectada al Sistema Eléctrico Nacional (SEN) de Chile.
 
 ---
 
